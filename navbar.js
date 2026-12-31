@@ -92,7 +92,7 @@ const CONSULT_FORM_URL = 'https://forms.gle/6vejLw9F3kpizfW69';
             <!-- 集合式下拉選單：訴訟實務工具 -->
             <div class="relative group">
               <button type="button" class="flex items-center gap-1 ${isTools ? 'text-[#a68421] font-bold' : 'text-gray-700 hover:text-[#1e293b] font-medium'} transition-colors text-base xl:text-lg whitespace-nowrap py-2 focus:outline-none">
-                <span>訴訟實務工具</span>
+                <span>實用工具</span>
                 <i data-lucide="chevron-down" class="w-4 h-4 transition-transform duration-200 group-hover:rotate-180"></i>
               </button>
               <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-all duration-200 absolute left-0 top-full pt-2 w-64 z-50">
@@ -125,7 +125,7 @@ const CONSULT_FORM_URL = 'https://forms.gle/6vejLw9F3kpizfW69';
         <!-- 手機版折疊子選單：訴訟實務工具 -->
         <div>
           <button id="vvi-tools-btn" type="button" class="w-full flex items-center justify-between px-3 py-2 ${isTools ? 'text-[#a68421] bg-[#fbf7e8] font-bold' : 'text-gray-700 hover:text-[#1e293b] hover:bg-gray-50 font-medium'} rounded-md focus:outline-none">
-            <span>訴訟實務工具</span>
+            <span>實用工具</span>
             <i id="vvi-tools-icon" data-lucide="chevron-down" class="w-4 h-4 transition-transform duration-200 ${isTools ? 'rotate-180' : ''}"></i>
           </button>
           <div id="vvi-tools-menu" class="${isTools ? '' : 'hidden'} pl-4 mt-1 space-y-1 border-l-2 border-[#d4af37]/50 ml-3">
