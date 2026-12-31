@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- 測試期間防止 Google 提前收錄（正式發布時再刪除這行即可） -->
+  <meta name="robots" content="noindex, nofollow" />
   <title>法院｜地檢署電話快速查詢 — 德勝國際法律事務所</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -65,58 +67,47 @@
 </head>
 <body class="bg-surface text-navy antialiased selection:bg-gold/30 selection:text-navy">
 
-  <!-- 頂部導覽列（沿用 vvilawfirm.com 7 項順序） -->
-  <header class="sticky top-0 z-40 bg-navy/95 backdrop-blur border-b border-gold/25 shadow-sm">
+<!-- 頂部導覽列（本機測試與正式網域通用版） -->
+  <nav class="bg-white shadow-sm fixed w-full z-50 top-0">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-16 md:h-20">
-        <a href="#top" class="flex items-center gap-3 group shrink-0">
-          <div class="w-9 h-9 rounded-lg bg-gold/15 border border-gold/50 flex items-center justify-center text-gold group-hover:bg-gold group-hover:text-navy transition-colors">
-            <i data-lucide="scale" class="w-5 h-5"></i>
-          </div>
-          <div class="leading-tight">
-            <span class="block font-serif text-base sm:text-lg font-bold tracking-wider text-white">德勝國際法律事務所</span>
-            <span class="block text-[10px] tracking-[0.2em] text-gold/90 uppercase">VVI International Law Firm</span>
-          </div>
-        </a>
-
-        <!-- Desktop Navigation: 關於我們 ➔ 專業領域 ➔ 律師團隊 ➔ 成功案例 ➔ 法律知識 ➔ 聯絡我們 ➔ 預約諮詢 -->
-        <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-200" aria-label="主導覽列">
-          <a href="#reference-hub" data-ref-jump="guide" class="hover:text-gold transition-colors">關於我們</a>
-          <a href="#reference-hub" data-ref-jump="attorneys" class="hover:text-gold transition-colors">專業領域</a>
-          <a href="#reference-hub" data-ref-jump="attorneys" class="hover:text-gold transition-colors">律師團隊</a>
-          <a href="#reference-hub" data-ref-jump="guide" class="hover:text-gold transition-colors">成功案例</a>
-          <a href="#reference-hub" data-ref-jump="status" class="hover:text-gold transition-colors">法律知識</a>
-          <button type="button" data-open-consult="一般法律諮詢" class="hover:text-gold transition-colors">聯絡我們</button>
-          <button type="button" data-open-consult="預約律師諮詢" class="px-4 py-2 rounded-lg bg-gold text-navy font-bold hover:bg-gold-light transition-colors shadow-sm flex items-center gap-1.5">
-            <i data-lucide="calendar-check" class="w-4 h-4"></i>
-            <span>預約諮詢</span>
+      <div class="flex justify-between items-center h-24 md:h-28">
+        <div class="flex-shrink-0 flex items-center">
+          <a href="index.html" class="flex items-center">
+            <img src="logo.png" alt="德勝國際法律事務所" class="h-16 md:h-20 w-auto object-contain">
+          </a>
+        </div>
+        <!-- 電腦版選單 -->
+        <div class="hidden md:flex items-center space-x-6 lg:space-x-8">
+          <a href="index.html#about" class="text-gray-700 hover:text-navy font-medium transition-colors text-lg">關於我們</a>
+          <a href="index.html#services" class="text-gray-700 hover:text-navy font-medium transition-colors text-lg">專業領域</a>
+          <a href="index.html#team" class="text-gray-700 hover:text-navy font-medium transition-colors text-lg">律師團隊</a>
+          <a href="cases.html" class="text-gray-700 hover:text-navy font-medium transition-colors text-lg">成功案例</a>
+          <a href="articles.html" class="text-gray-700 hover:text-navy font-medium transition-colors text-lg">法律知識</a>
+          <a href="index.html#contact" class="text-gray-700 hover:text-navy font-medium transition-colors text-lg">聯絡我們</a>
+          <a href="https://forms.gle/6vejLw9F3kpizfW69" target="_blank" rel="noopener noreferrer" class="bg-gold text-white px-6 py-2.5 rounded-sm hover:bg-yellow-600 transition-colors font-bold text-lg shadow-sm">預約諮詢</a>
+        </div>
+        <!-- 手機版漢堡按鈕 -->
+        <div class="md:hidden flex items-center">
+          <button id="mobileMenuBtn" type="button" class="text-gray-700 hover:text-navy focus:outline-none" aria-label="開啟選單" aria-expanded="false">
+            <i data-lucide="menu" class="w-8 h-8"></i>
           </button>
-        </nav>
-
-        <button id="mobileMenuBtn" type="button" class="lg:hidden p-2 rounded-lg text-slate-200 hover:text-gold hover:bg-white/10 transition-colors" aria-label="開啟選單" aria-expanded="false">
-          <i data-lucide="menu" class="w-6 h-6"></i>
-        </button>
+        </div>
       </div>
     </div>
-
-    <!-- Mobile Menu -->
-    <div id="mobileMenu" class="hidden lg:hidden bg-navy-dark border-t border-gold/20 px-4 pt-2 pb-5 space-y-1">
-      <a href="#reference-hub" data-ref-jump="guide" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold">關於我們</a>
-      <a href="#reference-hub" data-ref-jump="attorneys" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold">專業領域</a>
-      <a href="#reference-hub" data-ref-jump="attorneys" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold">律師團隊</a>
-      <a href="#reference-hub" data-ref-jump="guide" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold">成功案例</a>
-      <a href="#reference-hub" data-ref-jump="status" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold">法律知識</a>
-      <button type="button" data-open-consult="一般法律諮詢" class="mobile-nav-link w-full text-left px-3 py-2.5 rounded-lg text-sm text-slate-200 hover:bg-white/5 hover:text-gold">聯絡我們</button>
-      <div class="pt-2">
-        <button type="button" data-open-consult="預約律師諮詢" class="mobile-nav-link w-full py-2.5 px-4 rounded-lg bg-gold text-navy font-bold text-sm text-center hover:bg-gold-light transition-colors">
-          預約諮詢
-        </button>
-      </div>
+    <!-- 手機版下拉選單 -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 pt-2 pb-4 space-y-1 shadow-lg">
+      <a href="index.html#about" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:text-navy hover:bg-gray-50 rounded-md font-medium">關於我們</a>
+      <a href="index.html#services" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:text-navy hover:bg-gray-50 rounded-md font-medium">專業領域</a>
+      <a href="index.html#team" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:text-navy hover:bg-gray-50 rounded-md font-medium">律師團隊</a>
+      <a href="cases.html" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:text-navy hover:bg-gray-50 rounded-md font-medium">成功案例</a>
+      <a href="articles.html" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:text-navy hover:bg-gray-50 rounded-md font-medium">法律知識</a>
+      <a href="index.html#contact" class="mobile-nav-link block px-3 py-2 text-gray-700 hover:text-navy hover:bg-gray-50 rounded-md font-medium">聯絡我們</a>
+      <a href="https://forms.gle/6vejLw9F3kpizfW69" target="_blank" rel="noopener noreferrer" class="mobile-nav-link block text-center bg-gold text-white px-4 py-2 rounded-sm hover:bg-yellow-600 transition-colors font-medium mt-4">預約諮詢</a>
     </div>
-  </header>
-
-  <!-- 淺色建築感頁首（與傳統深色橫幅＋重疊卡片徹底區隔） -->
-  <section id="top" class="bg-white border-b border-slate-200 masthead-pattern">
+  </nav>
+  
+  <!-- 淺色建築感頁首（已加上 pt-24 md:pt-28 避免被上方導覽列遮擋） -->
+  <section id="top" class="bg-white border-b border-slate-200 masthead-pattern pt-24 md:pt-28">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7 sm:py-9">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-5">
         <div class="border-l-4 border-gold pl-4 sm:pl-5">
