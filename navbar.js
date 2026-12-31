@@ -81,8 +81,8 @@ const CONSULT_FORM_URL = 'https://forms.gle/6vejLw9F3kpizfW69';
             </a>
           </div>
 
-          <!-- 右側：電腦版選單 -->
-          <div class="hidden lg:flex items-center space-x-5 xl:space-x-7">
+          <!-- 右側：電腦版選單（精簡為 6 項文字 ＋ 1 個金色按鈕） -->
+          <div class="hidden lg:flex items-center space-x-6 xl:space-x-8">
             <a href="${homePrefix}#about" class="${desktopLinkClass(false)}">關於我們</a>
             <a href="${homePrefix}#services" class="${desktopLinkClass(false)}">專業領域</a>
             <a href="${homePrefix}#team" class="${desktopLinkClass(isTeam)}">律師團隊</a>
@@ -102,7 +102,6 @@ const CONSULT_FORM_URL = 'https://forms.gle/6vejLw9F3kpizfW69';
               </div>
             </div>
 
-            <a href="${homePrefix}#contact" class="${desktopLinkClass(false)}">聯絡我們</a>
             <a href="${CONSULT_FORM_URL}" target="_blank" rel="noopener noreferrer" class="bg-[#d4af37] text-white px-5 xl:px-6 py-2.5 rounded-sm hover:bg-yellow-600 transition-colors font-bold text-base xl:text-lg shadow-sm whitespace-nowrap">預約諮詢</a>
           </div>
 
@@ -134,7 +133,6 @@ const CONSULT_FORM_URL = 'https://forms.gle/6vejLw9F3kpizfW69';
           </div>
         </div>
 
-        <a href="${homePrefix}#contact" class="${mobileLinkClass(false)}">聯絡我們</a>
         <a href="${CONSULT_FORM_URL}" target="_blank" rel="noopener noreferrer" class="block text-center bg-[#d4af37] text-white px-4 py-2 rounded-sm hover:bg-yellow-600 transition-colors font-medium mt-4">預約諮詢</a>
       </div>
     </nav>
